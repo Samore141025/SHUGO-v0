@@ -1,0 +1,15 @@
+# Runtime & PID files
+.shugo.pid
+*.log
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+shugo-env/
+shugo_env/
+shugo-dev/
+.venv/
+venv/
