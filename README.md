@@ -7,38 +7,16 @@
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Security](https://img.shields.io/badge/Security-Penetration%20Testing-red.svg)](https://github.com/0x4m4/shugo)
-[![MCP](https://img.shields.io/badge/MCP-Compatible-purple.svg)](https://github.com/0x4m4/shugo)
+[![Security](https://img.shields.io/badge/Security-Penetration%20Testing-red.svg)](https://github.com/Samore141025/SHUGO-v0)
+[![MCP](https://img.shields.io/badge/MCP-Compatible-purple.svg)](https://github.com/Samore141025/SHUGO-v0)
 [![Version](https://img.shields.io/badge/Version-v0-orange.svg)](https://github.com/Samore141025/SHUGO-v0/releases)
-[![Tools](https://img.shields.io/badge/Security%20Tools-150%2B-brightgreen.svg)](https://github.com/0x4m4/shugo)
-[![Agents](https://img.shields.io/badge/AI%20Agents-12%2B-purple.svg)](https://github.com/0x4m4/shugo)
-[![Stars](https://img.shields.io/github/stars/0x4m4/shugo?style=social)](https://github.com/0x4m4/shugo)
+[![Tools](https://img.shields.io/badge/Security%20Tools-150%2B-brightgreen.svg)](https://github.com/Samore141025/SHUGO-v0)
+[![Agents](https://img.shields.io/badge/AI%20Agents-12%2B-purple.svg)](https://github.com/Samore141025/SHUGO-v0)
+[![Stars](https://img.shields.io/github/stars/Samore141025/SHUGO-v0?style=social)](https://github.com/Samore141025/SHUGO-v0)
 
 **Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents**
 
-**Owned & developed by [OTT Cybersecurity LLC](https://overthetop.ae/)**
-
-[📋 What's New](#whats-new-in-v60) • [🏗️ Architecture](#architecture-overview) • [🚀 Installation](#installation) • [🛠️ Features](#features) • [🤖 AI Agents](#ai-agents) • [📡 API Reference](#api-reference)
-
-</div>
-
----
-
-<div align="center">
-
-## Follow Our Social Accounts
-
-<p align="center">
-  <a href="https://discord.gg/BWnmrrSHbA">
-    <img src="https://img.shields.io/badge/Discord-Join-7289DA?logo=discord&logoColor=white&style=for-the-badge" alt="Join our Discord" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/company/shugo">
-    <img src="https://img.shields.io/badge/LinkedIn-Follow%20us-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" alt="Follow us on LinkedIn" />
-  </a>
-</p>
-
-
+[🏗️ Architecture](#architecture-overview) • [🚀 Installation](#installation) • [🛠️ Features](#features) • [🤖 AI Agents](#ai-agents) • [📡 API Reference](#api-reference)
 
 </div>
 
@@ -112,12 +90,12 @@ graph TD
 
 ## Installation
 
-### Quick Setup to Run the shugo MCPs Server
+### Quick Setup to Run the SHUGO MCP Server
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/0x4m4/shugo.git
-cd shugo
+git clone https://github.com/Samore141025/SHUGO-v0.git
+cd SHUGO-v0
 
 # 2. Create virtual environment
 python3 -m venv shugo-env
@@ -129,11 +107,20 @@ pip3 install -r requirements.txt
 
 ```
 
-### Installation and Setting Up Guide for various AI Clients:
+### Installation and Setting Up Guide for Various AI Clients
 
-#### Installation & Demo Video
+Follow these steps to connect SHUGO to your AI client:
 
-Watch the full installation and setup walkthrough here: [YouTube - SHUGO Installation & Demo](https://www.youtube.com/watch?v=pSoftCagCm8)
+1. **Start the SHUGO server** inside the project directory:
+   ```bash
+   python3 shugo.py start
+   ```
+2. **Verify the server is healthy**:
+   ```bash
+   python3 shugo.py status
+   ```
+3. **Configure your AI client** using the JSON examples in [AI Client Integration Setup](#ai-client-integration-setup) below (point `"command"` to your virtual environment's Python, e.g. `/path/to/SHUGO-v0/shugo-env/bin/python3`, and `"args"` to `/path/to/SHUGO-v0/shugo_mcp.py`).
+4. **Restart your AI client** so it loads the `shugo` MCP tools, then start with an authorized target prompt (see [Usage Examples](#usage-examples)).
 
 #### Supported AI Clients for Running & Integration
 
@@ -145,8 +132,6 @@ You can install and run SHUGO MCPs with various AI clients, including:
 - **Cursor**
 - **Claude Desktop**
 - **Any MCP-compatible agent**
-
-Refer to the video above for step-by-step instructions and integration examples for these platforms.
 
 
 
@@ -246,7 +231,7 @@ Edit `~/.config/Claude/claude_desktop_config.json`:
     "shugo": {
       "command": "python3",
       "args": [
-        "/path/to/shugo/shugo_mcp.py",
+        "/path/to/SHUGO-v0/shugo_mcp.py",
         "--server",
         "http://localhost:8888"
       ],
@@ -268,7 +253,7 @@ Configure VS Code settings in `.vscode/settings.json`:
       "type": "stdio",
       "command": "python3",
       "args": [
-        "/path/to/shugo/shugo_mcp.py",
+        "/path/to/SHUGO-v0/shugo_mcp.py",
         "--server",
         "http://localhost:8888"
       ]
@@ -606,14 +591,14 @@ AI Agent: "Thank you for clarifying ownership and intent. To proceed with a pene
 
 ---
 
-## SHUGO v7.0 - Release Coming Soon!
+## Next Version Coming Soon!
 
 ### Key Improvements & New Features
 
 - **Streamlined Installation Process** - One-command setup with automated dependency management
 - **Docker Container Support** - Containerized deployment for consistent environments
 - **250+ Specialized AI Agents/Tools** - Expanded from 150+ to 250+ autonomous security agents
-- **Native Desktop Client** - Full-featured Application ([www.shugo.com](https://www.shugo.com))
+- **Native Desktop Client** - Full-featured Application
 - **Advanced Web Automation** - Enhanced Selenium integration with anti-detection
 - **JavaScript Runtime Analysis** - Deep DOM inspection and dynamic content handling
 - **Memory Optimization** - 40% reduction in resource usage for large-scale operations
@@ -692,8 +677,8 @@ We welcome contributions from the cybersecurity and AI community!
 
 ```bash
 # 1. Fork and clone the repository
-git clone https://github.com/0x4m4/shugo.git
-cd shugo
+git clone https://github.com/Samore141025/SHUGO-v0.git
+cd SHUGO-v0
 
 # 2. Create development environment
 python3 -m venv shugo-dev
@@ -722,61 +707,7 @@ MIT License - see LICENSE file for details.
 
 ---
 
-## Author
-
-**m0x4m4** - [www.0x4m4.com](https://www.0x4m4.com) | [SHUGO](https://www.shugo.com)
-
----
-
-## Owned & Developed By
-
-<p align="center">
-  <strong>SHUGO is owned and developed by OTT Cybersecurity LLC</strong>
-</p>
-
-<p align="center">
-  <a href="https://overthetop.ae/">
-    <img src="assets/ott-logo.png" alt="OTT Cybersecurity LLC Logo" width="150" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://overthetop.ae/">
-    <img src="https://img.shields.io/badge/Visit-overthetop.ae-E11D2E?style=for-the-badge&logo=shield&logoColor=white" alt="Visit overthetop.ae" />
-  </a>
-</p>
-
----
-
-## Official Sponsor
-
-<p align="center">
-  <strong>Sponsored By LeaksAPI - Live Dark Web Data leak checker</strong>
-</p>
-
-<p align="center">
-  <a href="https://leak-check.net">
-    <img src="assets/leaksapi-logo.png" alt="LeaksAPI Logo" width="150" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://leak-check.net">
-    <img src="assets/leaksapi-banner.png" alt="LeaksAPI Banner" width="450" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://leak-check.net">
-    <img src="https://img.shields.io/badge/Visit-leak--check.net-00D4AA?style=for-the-badge&logo=shield&logoColor=white" alt="Visit leak-check.net" />
-  </a>
-</p>
-
----
-
 <div align="center">
-
-## 🌟 **Star History**
-
-[![Star History Chart](https://api.star-history.com/svg?repos=0x4m4/shugo&type=Date)](https://star-history.com/#0x4m4/shugo&Date)
 
 ### **📊 Project Statistics**
 
@@ -789,11 +720,11 @@ MIT License - see LICENSE file for details.
 
 ### **🚀 Ready to Transform Your AI Agents?**
 
-**[⭐ Star this repository](https://github.com/0x4m4/shugo)** • **[🍴 Fork and contribute](https://github.com/0x4m4/shugo/fork)** • **[📖 Read the docs](docs/)**
+**[⭐ Star this repository](https://github.com/Samore141025/SHUGO-v0)** • **[🍴 Fork and contribute](https://github.com/Samore141025/SHUGO-v0/fork)** • **[🚀 Quick Start](#installation)**
 
 ---
 
-**Made with ❤️ by the cybersecurity community for AI-powered security automation**
+**Built for AI-powered security automation and authorized penetration testing**
 
 *SHUGO v0 - Where artificial intelligence meets cybersecurity excellence*
 
